@@ -1,0 +1,5 @@
+name: RandomPosition
+version: 1.0.0
+author: ByteForge88
+api: 1.0.0-alpha1
+main: byteforge88\randompos\RandomPosition
